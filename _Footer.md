@@ -1,1 +1,1 @@
-Copyright (c) 2022 [@6pm-crew](https://github.com/6pm-crew)
+[> 홈 페이지로 이동하기](https://github.com/6pm-crew/play/wiki)
