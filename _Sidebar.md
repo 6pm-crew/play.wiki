@@ -1,15 +1,13 @@
 ## 00. C 프로그램의 설계
-- 강좌 소개
-- [빌드 시스템](00_02.BuildSystems)
-- [선언 지정자](00_03.Declarations)
-- [구조체의 이해](00_04.StructsAndUnions)
-- [다중 소스 파일](00_05.MultipleSourceFiles)
-- [모듈과 정보 은닉](00_06.ModulesAndInfoHiding)
+- [빌드 시스템](00_01.BuildSystems)
+- [선언 지정자](00_02.Declarations)
+- [구조체의 이해](00_03.StructsAndUnions)
+- [다중 소스 파일](00_04.MultipleSourceFiles)
+- [모듈과 정보 은닉](00_05.ModulesAndInfoHiding)
 - 매크로와 전처리기
 - 외부 라이브러리 사용
 
 ## 01. 오픈 소스 소프트웨어
-- 강좌 소개
 - 구글링의 중요성
 - Git과 버전 관리 시스템
 - GitHub를 이용한 저장소 호스팅
@@ -17,7 +15,7 @@
 - 프로젝트의 기여 및 관리
 
 ## 02. raylib 라이브러리
-- 강좌 소개
+- 라이브러리 소개
 - 주요 특징 및 모듈
 - 첫 번째 프로그램
 - 게임 창과 커서 관리하기
