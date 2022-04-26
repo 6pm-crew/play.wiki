@@ -16,4 +16,4 @@ raylib는 공식 API 문서가 따로 없으며, 라이브러리의 사용법을
 
 여러분을 응원합니다...!
 
-— [김재덕 @ 6PM](https://github.com/jdeokkim)
+— [김재덕 @ 6PM](https://github.com/jdeokkim) x [고동현 @ 6PM](https://github.com/dennis0324)
