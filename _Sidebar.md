@@ -10,8 +10,7 @@ ___
 - [구조체의 이해](00_03.StructsAndUnions)
 - [다중 소스 파일](00_04.MultipleSourceFiles)
 - [모듈과 정보 은닉](00_05.ModulesAndInfoHiding)
-- 매크로와 전처리기
-- 외부 라이브러리 사용
+- [매크로와 전처리기](00_06.ThePreprocessor)
 
 ## 01. 오픈 소스 소프트웨어
 - 구글링의 중요성
