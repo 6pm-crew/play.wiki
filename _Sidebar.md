@@ -21,7 +21,7 @@ ___
 ## 02. raylib 라이브러리
 - [라이브러리 소개](02_01.Introduction)
 - [개발 환경 구축](02_02.GettingStarted)
-- 첫 번째 프로그램
+- [첫 번째 프로그램](02_03.TheFirstProgram)
 - 게임 창과 커서 관리
 - 프레임, 시간과 타이머
 - [픽셀, 선분과 기본 도형](02_06.PrimitiveShapes)
