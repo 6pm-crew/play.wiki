@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/6pm-crew/.github/master/images/6pm-banner.png" alt="6PM 동아리 배너"><br>
+<img src="https://raw.githubusercontent.com/6pm-crew/.github/master/images/6pm-banner.png" alt="6PM 동아리 배너"><br />
 
 `6pm-crew/play` 위키에 오신 여러분을 진심으로 환영합니다.
 
