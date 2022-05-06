@@ -26,9 +26,9 @@ ___
 - [프레임, 시간과 타이머](02_05.FramesAndTimers)
 - [픽셀, 선분과 기본 도형](02_06.PrimitiveShapes)
 - [마우스와 키보드 입력](02_07.MouseAndKeyEvents)
-- 벡터 글꼴과 비트맵 글꼴
+- [벡터 글꼴과 비트맵 글꼴](02_08.UsingBitmapFonts)
 - [이미지와 텍스처의 사용](02_09.ImagesAndTextures)
 - 카메라와 렌더 텍스처
 - 충돌 감지와 충돌 해결
-- 효과음과 음악 재생
+- [효과음과 음악 재생](02_12.SoundsAndMusicStreams)
 - 그 외 유용한 함수
