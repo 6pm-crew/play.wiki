@@ -15,7 +15,7 @@ ___
 ## 01. 오픈 소스 소프트웨어
 - [오픈 소스 소프트웨어란?](01_01.WhatIsOpenSourceProgram)
 - [Git과 버전 관리 시스템](01_02.git&VCS)
-- GitHub를 이용한 저장소 호스팅
+- [GitHub를 이용한 저장소 호스팅](01_03.Using_Github)
 - 프로젝트의 기여 및 관리
 
 ## 02. raylib 라이브러리
